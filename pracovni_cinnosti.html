@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <!-- Správné měřítko na mobilech -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Majka Počarovská</title>
+  <!-- Připojení externího souboru se styly -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<!--
+<script>
+  const toggle = document.querySelector('.menu-toggle');
+  const links = document.getElementById('nav-links');
+
+  toggle.addEventListener('click', () => {
+    const open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+-->
+
+<body>
+
+  <!-- Odkaz pro přeskočení na obsah pro klávesnici/čtečky -->
+  <a class="skip-link" href="#obsah">Přeskočit na obsah</a>
+
+  <!-- Hlavička -->
+  <header class="site-header">
+    <h1 class="site-title" >Osobní stránky Marie Počarovské</h1>
+    <h2 class="site-tagline">Matematika a informatika jak je učím a objevuji ...</h2>
+    <h3 class="site-tagline">a všehochuť věcí, které mi přinášejí radost, inspiraci i zábavu.</h3>
+  </header>
+
+  <!-- Navigace -->
+  <nav class="site-nav">
+    <ul>
+      <li><a href="index.html" >O mně</a></li>
+      <li><a href="matematika.html">Matematika</a></li>
+      <li><a href="informatika.html">Informatika</a></li>
+      <li><a href="#" class="active">Pracovní činnosti</a></li>
+    </ul>
+  </nav>
+   
+<main id="hlavni_obsah">
+    <div class="layout_2sl">
+      <article class="debug" aria-labelledby="hlavni_nadpis">
+        <h2 id="hlavni_nadpis">Pracovní činnosti</h2>
+
+        <section id="galerie">
+        	<h2>Fotogalerie prací</h2>
+        		<div class="foto-grid">
+            	<figure>
+            		<img src="soubory/most_1.jpg" alt="Leonardův most">
+            		<figcaption>Leonardův most - 6. třída</figcaption>
+            	</figure>
+
+            	<figure>
+            		<img src="soubory/lodicka_1.jpg" alt="Lodička">
+            		<figcaption>Lodička na gumičkový pohon - 6. třída</figcaption>
+				</figure>
+
+				<figure>
+					<video controls style="width: 100%;">
+				    <source src="soubory/lodicka.mp4" type="video/mp4">
+		                Váš prohlížeč nepodporuje přehrávání videa. 
+				        <a href="soubory/lodicka.mp4">Zde si ho můžete stáhnout.</a>
+					</video>
+					<figcaption>Lodička na balónkový pohon - 6. třída</figcaption>
+				</figure>
+
+
+            	<figure>
+            		<img src="soubory/prumety_2.jpg" alt="Model z kostek">
+            		<figcaption>Od realizace v prostoru ...</figcaption>
+							</figure>
+
+            	<figure>
+            		<img src="soubory/prumety_1.jpg" alt="Půdorys, nárys a bokorys">
+            		<figcaption>... k plánu na papíře</figcaption>
+							</figure>
+
+
+        		</div>
+        </section>
+  <!-- recepty 
+				<section id="recepty">
+				  <h2>Vyzkoušené recepty</h2>
+					  <ul class="recipe-list">
+					    <li><a href="">recept 1</a></li>
+					    <li><a href="">recept 2</a></li>
+					  </ul>
+				</section> -->
+
+		<section id="clanky">
+			<h2>Pro inspiraci</h2>
+				<article class="post-preview">
+					<h3>Hledání ideální kostky: když se dřevo potká s daty</h3>
+					<h4>Dílna: výroba kostky</h4>
+					<p>Vše začalo v dílnách. Žáci si vlastnoručně vyrobili dřevěnou hrací kostku. Cílem byla preciznost – čím přesněji je kostka opracovaná, tím "spravedlivěji" by měla padat. Ale jak to dokázat?</p>
+					<h4>U počítače: sběr dat a testování</h4>
+					<p>Tady nastoupila informatika. Každý žák provedl se svou kostkou 180 hodů. Pro záznam použili předpřipravenou tabulku, která automaticky sčítala výskyty jednotlivých čísel (1 až 6). Žáci v reálném čase viděli, jak se jejich hodové řady plní.</p>
+					<h4>Matematika: co je to "přesnost"?</h4>
+					<p>V hodině matematiky se nad výsledky otevřela diskuze: Která kostka je nejlepší? Logicky jsme dospěli k tomu, že u ideální kostky by každé číslo mělo padnout přesně 30krát (180 hodů / 6 stěn). Vysvětlili jsme si zákon velkých čísel (přiměřeně žákům základní školy) a proč by pro větší jistotu bylo potřeba hodů mnohem více. Klíčovou otázkou však bylo: <em>Jak matematicky vyjádřit, kdo se tomuto ideálu přiblížil nejvíce?</em> </p>
+					<h4>Finále: absolutní hodnota a vítěz (informatika a matematika v jednom)</h4>
+					<p>Vrátili jsme se k počítačům, abychom tabulku doplnili o výpočty odchylek od ideálního stavu (30). Žáci sami přišli na to, že pokud odchylky jen sečtou, kladná a záporná čísla se vyruší. To nás dovedlo k praktickému využití absolutní hodnoty. Ten, komu vyšel celkový součet absolutních odchylek nejmenší, se stal držitelem titulu "Výrobce nejpřesnější kostky".</p>
+
+				</article>
+
+				<div class="download-box">
+					<h4 style="margin-top: 0;">Zkuste si to také!</h4>
+					<p>Chcete si se žáky vyzkoušet podobný experiment? Stáhněte si moji šablonu pro záznam hodů. Šablona je chráněná proti nechtěnému smazání vzorců. Stačí vyplňovat pouze bílá pole s hodnotami hodů, žlutá pole se dopočítají sama. </p>
+  					<ul class="download-list">
+				    	<li> <a href="https://docs.google.com/spreadsheets/d/1HUwf0QEiiKI-ixD78KohaacssLdzMVp2IJoP9gn_JV8/copy" target="_blank">Vytvořte si vlastní kopii v Google tabulkách</a></li>
+
+						<li> <a href="https://docs.google.com/spreadsheets/d/1HUwf0QEiiKI-ixD78KohaacssLdzMVp2IJoP9gn_JV8/export?format=xlsx" download> Stáhněte si šablonu pro Microsoft Excel (.xlsx) </a> </li>
+					</ul>
+				</div>
+		</section>
+
+      </article>
+      
+    
+    <aside class="debug postranni_sloupec" aria-labelledby="odkazy">
+    <h2 class="debug" id="odkazy">Odkazy</h2>
+    <ul>
+        <li><a href="https://www.zsmiroslav.cz/">Základní škola Miroslav</a></li>
+        <li><a href="https://udif.cz/...">ÚDIF</a></li>
+				<li><a href="https://www.youtube.com/watch?v=ivhDiIadRcg" target="_blank">Leonardův most - video</a></li>
+    </ul>
+
+    <h2 class="debug">Kontakt</h2>
+    <ul>
+        <li><a href="mailto:pocarovskam@zsmiroslav.cz">pocarovskam@zsmiroslav.cz</a></li>
+    </ul>
+    </aside>
+    
+  </div>
+
+</main> 
+
+<footer>
+  <div class="site-footer">
+    &copy; <span id="year"></span> Marie Počarovská, všechna práva vyhrazena.
+  </div>
+
+</footer>
+
+<script>
+  // Tento JavaScript nastaví aktuální rok ve footeru.
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+  <!-- Přepínač tmavého režimu 
+  <div class="dark-toggle">
+    <label>
+      <input type="checkbox" id="darkSwitch"> Tmavý režim
+    </label>
+  </div> -->
+
+</body>
+</html>

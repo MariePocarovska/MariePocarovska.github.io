@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <!-- Správné měřítko na mobilech -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Majka Počarovská</title>
+  <!-- Připojení externího souboru se styly -->
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+
+
+
+<body>
+  <!-- Odkaz pro přeskočení na obsah pro klávesnici/čtečky -->
+  <a class="skip-link" href="#obsah">Přeskočit na obsah</a>
+
+  <!-- Hlavička -->
+  <header class="site-header">
+    <h1 class="site-title" >Osobní stránky Marie Počarovské</h1>
+    <h2 class="site-tagline">Matematika a informatika jak je učím a objevuji ...</h2>
+    <h3 class="site-tagline">a všehochuť věcí, které mi přinášejí radost, inspiraci i zábavu.</h3>
+  </header>
+
+  <!-- Navigace -->
+  <nav class="site-nav">
+    <ul>
+      <li><a href="#" class="active">O mně</a></li>
+      <li><a href="matematika.html">Matematika</a></li>
+      <li><a href="informatika.html">Informatika</a></li>
+      <li><a href="pracovni_cinnosti.html">Pracovní činnosti</a></li>
+    </ul>
+  </nav>
+   
+<main id="obsah">
+  <div class="layout_2sl">
+    <article class="debug" aria-labelledby="hlavni_nadpis">
+      <h2 id="hlavni_nadpis">Proč ksakru vůbec učím? (a proč mě to baví)</h2>
+        <p class="debug">Narodila jsem se v sedmdesátých letech v Českém Těšíně. Tam jsem také chodila na místní základní školu, která měla jednu obrovskou výhodu - byla cca 100 metrů od paneláku, ve kterém jsme tehdy bydleli. A na této škole jsem zažila první momenty, které formovaly můj přístup ke kantořině. Potkala jsem inspirativní kantory i pár "anti-vzorů", díky kterým jsem měla později v učitelské praxi jasno, že <em>takhle tedy nikdy...</em> </p>
+        <p class="debug">Po základce jsem šla studovat na Gymnázium Mikuláše Koperníka v Bílovci, kde se panu profesorovi Juřinovi podařilo ještě více prohloubit mou vášeň pro matematiku.</p>
+        <p class="debug">Následovalo studium na Přírodovědecké fakultě Masarykovy univerzity v Brně, obor učitelství všeobecně vzdělávacích předmětů pro střední školy, aprobace matematika-deskriptivní geometrie. Ne že bych měla už v té době jasno, že chci opravdu učit, jen jsem tak nějak nevěděla, co bych jako vlastně s tou matematikou měla dělat.</p>
+  </article>
+    
+    <aside class="debug" aria-labelledby="odkazy">
+      <h2 class="debug" id="odkazy">Odkazy</h2>
+      <ul>
+        <li><a href="https://www.zsmiroslav.cz/">Základní škola Miroslav</a></li>
+        <li><a href="https://udif.cz/?srsltid=AfmBOorJcp3hzfQSoHcGLys3ktj-EJ16fX0EIqr03LG3nqYMvIWOM7fT">ÚDIF</a></li>
+      </ul>
+
+      <h2 class="debug">Kontakt</h2>
+      <ul>
+      <li> <a href="mailto:pocarovskam@zsmiroslav.cz">pocarovskam@zsmiroslav.cz</a></li>
+      </ul>
+    </aside>  
+    </div>
+</main>
+
+<footer>
+  <div class="site-footer">
+    &copy; <span id="year"></span> Marie Počarovská, všechna práva vyhrazena.
+  </div>
+
+</footer>
+
+<script>
+  // Tento JavaScript nastaví aktuální rok ve footeru.
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+
+  <!-- Přepínač tmavého režimu 
+  <div class="dark-toggle">
+    <label>
+      <input type="checkbox" id="darkSwitch"> Tmavý režim
+    </label>
+  </div>  -->
+
+</body>
+</html>

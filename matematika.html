@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <!-- Správné měřítko na mobilech -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Majka Počarovská</title>
+  <!-- Připojení externího souboru se styly -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<!--
+<script>
+  const toggle = document.querySelector('.menu-toggle');
+  const links = document.getElementById('nav-links');
+
+  toggle.addEventListener('click', () => {
+    const open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+-->
+
+<body>
+
+  <!-- Odkaz pro přeskočení na obsah pro klávesnici/čtečky -->
+  <a class="skip-link" href="#obsah">Přeskočit na obsah</a>
+
+  <!-- Hlavička -->
+  <header class="site-header">
+    <h1 class="site-title" >Osobní stránky Marie Počarovské</h1>
+    <h2 class="site-tagline">Matematika a informatika jak je učím a objevuji ...</h2>
+    <h3 class="site-tagline">a všehochuť věcí, které mi přinášejí radost, inspiraci i zábavu.</h3>
+  </header>
+
+  <!-- Navigace -->
+  <nav class="site-nav">
+    <ul>
+      <li><a href="index.html" >O mně</a></li>
+      <li><a href="#" class="active">Matematika</a></li>
+      <li><a href="informatika.html">Informatika</a></li>
+      <li><a href="pracovni_cinnosti.html">Pracovní činnosti</a></li>
+    </ul>
+  </nav>
+   
+<main id="hlavni_obsah">
+    <div class="layout_2sl">
+      <article class="debug" aria-labelledby="hlavni_nadpis">
+        <h2 id="hlavni_nadpis">Matematika</h2>
+        <h3>Materiály ke stažení</h3>
+        <p>Pro potřeby svých deváťáků jsem vytvořila dokumenty, do kterých jsem "vypreparovala" příklady z příjmacích testů Cermatu (JPZ na střední školy) podle tématu.</p>
+
+        <ul class="download-list">
+          <li><a href="soubory/Rovnice.pdf" download>Rovnice (PDF)</a></li>
+          <li><a href="soubory/Upravy_vyrazu.pdf" download>Úpravy výrazů (PDF)</a></li>
+          <li><a href="soubory/Zlomky.pdf" download>Zlomky (PDF)</a></li>
+        </ul>  
+      </article>
+      
+    
+    <aside class="debug postranni_sloupec" aria-labelledby="odkazy">
+    <h2 class="debug" id="odkazy">Odkazy</h2>
+    <ul>
+        <li><a href="https://www.zsmiroslav.cz/">Základní škola Miroslav</a></li>
+        <li><a href="https://udif.cz/...">ÚDIF</a></li>
+    </ul>
+
+    <h2 class="debug">Kontakt</h2>
+    <ul>
+        <li><a href="mailto:pocarovskam@zsmiroslav.cz">pocarovskam@zsmiroslav.cz</a></li>
+    </ul>
+    </aside>
+    
+  </div>
+
+</main> 
+
+<footer>
+  <div class="site-footer">
+    &copy; <span id="year"></span> Marie Počarovská, všechna práva vyhrazena.
+  </div>
+
+</footer>
+
+<script>
+  // Tento JavaScript nastaví aktuální rok ve footeru.
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+  <!-- Přepínač tmavého režimu 
+  <div class="dark-toggle">
+    <label>
+      <input type="checkbox" id="darkSwitch"> Tmavý režim
+    </label>
+  </div> -->
+
+</body>
+</html>
